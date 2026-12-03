@@ -1,0 +1,11 @@
+{
+  "name": "NeonCam.exe",
+  "description": "Retro Windows XP & Windows 98 digital camera, real-time shader pipeline, pro photography controls, gallery, and photo editor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

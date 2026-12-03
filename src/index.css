@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --xp-blue: #245edb;
+    --xp-blue-dark: #1941a5;
+    --xp-silver: #d6d6d6;
+    --xp-button-blue: #3c7ff0;
+    --xp-light-silver: #f1f1f1;
+    --win98-grey: #c0c0c0;
+    --win98-dark-grey: #808080;
+    --win98-black: #000000;
+    --font-ui: "Tahoma", "Plus Jakarta Sans", sans-serif;
+    --font-lcd: "Space Mono", monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .font-lcd {
+    font-family: var(--font-lcd);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Custom XP & Win98 bevel utilities */
+  .xp-window {
+    background-color: #d6d6d6;
+    border: 2px solid #245edb;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    box-shadow:
+      0 18px 42px rgba(0, 0, 0, 0.42),
+      inset 1px 1px 0 rgba(255, 255, 255, 0.75);
+  }
+
+  .xp-titlebar {
+    background: linear-gradient(
+      180deg,
+      #3d88ff 0%,
+      #245edb 18%,
+      #245edb 84%,
+      #1941a5 100%
+    );
+    color: #ffffff;
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.55);
+  }
+
+  .xp-panel {
+    background-color: #f1f1f1;
+    border: 1px solid #9e9e9e;
+    border-radius: 4px;
+    box-shadow: inset 1px 1px 0 #ffffff;
+  }
+
+  .xp-btn {
+    background: linear-gradient(180deg, #ffffff 0%, #e4e4e4 48%, #d6d6d6 100%);
+    border: 1px solid #6b6b6b;
+    border-radius: 3px;
+    color: #111111;
+    box-shadow: inset 1px 1px 0 #ffffff;
+  }
+
+  .xp-btn:hover:not(:disabled) {
+    border-color: #3c7ff0;
+    box-shadow: inset 0 0 0 1px #9ec1ff;
+  }
+
+  .xp-btn:active:not(:disabled) {
+    background: linear-gradient(180deg, #d6d6d6 0%, #e8e8e8 100%);
+    box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.25);
+  }
+
+  .xp-btn-primary {
+    background: linear-gradient(180deg, #5d9bff 0%, #3c7ff0 45%, #245edb 100%);
+    border: 1px solid #163d96;
+    border-radius: 3px;
+    color: #ffffff;
+    box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.45);
+  }
+
+  .xp-btn-primary:hover:not(:disabled) {
+    background: linear-gradient(180deg, #6da7ff 0%, #4b89f5 45%, #2b68eb 100%);
+  }
+
+  .win98-window {
+    background-color: #c0c0c0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    box-shadow:
+      inset -1px -1px 0 #808080,
+      inset 1px 1px 0 #dfdfdf,
+      0 18px 40px rgba(0, 0, 0, 0.45);
+  }
+
+  .win98-titlebar {
+    background: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+    color: #ffffff;
+  }
+
+  .win98-panel {
+    background-color: #c0c0c0;
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    box-shadow: inset 1px 1px 0 #000000;
+  }
+
+  .win98-raised {
+    background-color: #c0c0c0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    box-shadow: inset -1px -1px 0 #808080;
+  }
+
+  .win98-btn {
+    background-color: #c0c0c0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #000000;
+    border-bottom: 2px solid #000000;
+    box-shadow: inset -1px -1px 0 #808080;
+    color: #000000;
+  }
+
+  .win98-btn:active:not(:disabled),
+  .win98-btn-active {
+    background-color: #b4b4b4;
+    border-top: 2px solid #000000;
+    border-left: 2px solid #000000;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+    box-shadow: inset 1px 1px 0 #808080;
+  }
+
+  .digicam-chassis {
+    background: linear-gradient(
+      145deg,
+      #ececec 0%,
+      #d6d6d6 38%,
+      #bdbdbd 75%,
+      #d2d2d2 100%
+    );
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.9),
+      inset -2px -2px 4px rgba(0, 0, 0, 0.22),
+      0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .lens-neon-ring {
+    box-shadow:
+      0 0 12px rgba(192, 38, 211, 0.65),
+      0 0 24px rgba(139, 92, 246, 0.4),
+      inset 0 0 8px rgba(217, 70, 239, 0.55);
+  }
+
+  /* Retro slider styling */
+  input[type="range"].retro-slider {
+    accent-color: #245edb;
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
